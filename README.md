@@ -1,16 +1,20 @@
 # top_meals
 
-A new Flutter project.
+A modern Flutter-based meal app designed to showcase various local and international dishes. The app provides detailed meal descriptions, pricing, favorites management, search functionality, and a clean user-friendly interface. Built with performance and smooth UX in mind using Riverpod state management for efficient and scalable data handling.
 
-## Getting Started
+✨ Features
+•	Browse meals by categories
+•	Display popular and recommended meals
+•	Detailed meal information screen
+  •	Meal image with placeholder loading state
+  •	Expandable description section
+  •	Price and rating display
+•	Add or remove meals from favorites
+•	Smooth scrolling UI with persistent header section
+•	Offer cards and promotional sections
+•	State management powered by Riverpod
 
-This project is a starting point for a Flutter application.
+🛠️ Technologies Used
+•	Flutter (Dart)
+•	Riverpod – State management
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
